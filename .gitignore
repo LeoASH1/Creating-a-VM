@@ -1,0 +1,8 @@
+# build artifacts
+*.o
+*.out
+*.exe
+/build/
+/dist/
+.DS_Store
+*.log
